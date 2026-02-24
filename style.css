@@ -1,0 +1,9 @@
+body{
+    background-color: aqua;
+}
+ul{
+display: flex;
+list-style-type: none;
+background-color: blue;
+color: white;
+}
